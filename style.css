@@ -1,0 +1,118 @@
+body{
+  font-family: 'Poppins', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #232424;
+  color: white;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.search-bar {
+  display: flex;
+}
+
+.search-bar input {
+  padding: 5px;
+  width: 300px;
+}
+
+.search-bar button {
+  padding: 5px 10px;
+  background: #febd69;
+  border: none;
+  cursor: pointer;
+}
+
+.cart {
+  font-size: 18px;
+}
+
+.banner {
+  background: #f3f3f3;
+  text-align: center;
+  padding: 40px;
+}
+
+.banner h1 {
+  margin-bottom: 10px;
+}
+
+.product {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 30px;
+  background-color: bisque;
+
+}
+
+.product-item {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 450px;
+}
+
+.product-item h2 {
+  margin: 15px 0 10px 0;
+  font-size: 18px;
+}
+
+.product-item p {
+  margin: 3px 0;
+  line-height: 1.6;
+}
+
+.product-item img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.product-item button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #febd69;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background: #131921;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+@media (max-width: 768px) {
+  .product {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .product {
+    grid-template-columns: 1fr;
+  }
+}
