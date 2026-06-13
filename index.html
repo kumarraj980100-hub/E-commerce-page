@@ -1,90 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- KEY: kumarraj980100@gmail.com -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>amazon</title>
-     <link rel="stylesheet" href="style.css">
-     <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <title>Amazon - Shop Online | Home Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!--kumarraj980100@gmail.com -->
     <header class="navbar">
+        <div class="navbar-left">
         <div class="logo">Amazon</div>
-        <div class="search-bar">
-            <input type="text" placeholder="search product...">
-            <button>search</button>
         </div>
-        <div class="cart">Cart</div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#categories">Categories</a>
+            <a href="#deals">Deals</a>
+            <a href="#about">About</a>
+        </nav>
+        <div class="navbar-right">
+            <div class="cart">🛒 <span class="cart-count">0</span></div>
+        </div>
     </header>
+
     <section class="banner">
-        <h1>Welcome to Amazon</h1>
-        <p>shop your favorite products here!</p>
+        <div class="banner-content">
+            <h1>Latest Tech.<br>Better Everyday.</h1>
+            <p>Explore top quality gadgets with the best performance and unbeatable prices.</p>
+            <button class="shop-btn">Shop Now →</button>
+        </div>
+        <div class="banner-images">
+            <div class="banner-img">📱</div>
+            <div class="banner-img">📱</div>
+            <div class="banner-img">⌚</div>
+            <div class="banner-img">🎧</div>
+        </div>
+    </section>
+
+    <section class="featured-header">
+        <h2>Featured Products</h2>
+        <div class="underline"></div>
     </section>
     <section class="product">
         <div class="product-item">
-            <img src="iphone 16.jpeg" alt="product 1">
-            <h2>Apple iPhone 16</h2>
-            <p>Ram: 8GB  Storage: 512GB<br>
-            BASED ON IOS 27<br>
-            WARRENTY: 1 YEAR
-            </p>
-            <p>₹79,900</p>
-            <button>Add to Cart</button>
+            <div class="product-image">
+                <img src="assets/iphone 16.jpeg" alt="Apple iPhone 16">
+                <div class="wishlist">♥</div>
+            </div>
+            <h3>Apple iPhone 16</h3>
+            <p class="product-desc">A18 Chip. Next level speed</p>
+            <p class="product-specs">Ram: 8GB | Storage: 512GB</p>
+            <p class="price">₹79,999</p>
+            <button class="buy-btn">🛒 Buy Now</button>
         </div>
         <div class="product-item">
-            <img src="s26.png" alt="product 2">
-            <h2>Samsung Galaxy S26</h2>
-            <p>Ram: 12GB  Storage: 256GB<br>
-            BASED ON ONE UI 6.8<br> 
-            WARRENTY: 1 YEAR
-            </p>
-            <p> ₹1,39,999</p>
-            <button>Add to Cart</button>
+            <div class="product-image">
+                <img src="assets/ipad air.png" alt="iPad Air">
+                <div class="wishlist">♥</div>
+            </div>
+            <h3>iPad Air</h3>
+            <p class="product-desc">Powerful. Portable. Perfect.</p>
+            <p class="product-specs">Display: 11-inch | Storage: 256GB</p>
+            <p class="price">₹59,999</p>
+            <button class="buy-btn">🛒 Buy Now</button>
         </div>
         <div class="product-item">
-            <img src="pixle.png"  alt="product 3">
-            <h2>Google Pixel 9</h2>
-            <p>Ram: 8GB  Storage: 128GB<br>
-            BASED ON ANDROID 16<br>
-            WARRENTY: 1 YEAR
-            </p>
-            <p> ₹67,900</p>
-            <button>Add to Cart</button>
+            <div class="product-image">
+                <img src="assets/pixle.png" alt="Google Pixel 9">
+                <div class="wishlist">♥</div>
+            </div>
+            <h3>Google Pixel 9</h3>
+            <p class="product-desc">The power of Google AI.</p>
+            <p class="product-specs">Ram: 8GB | Storage: 128GB</p>
+            <p class="price">₹49,999</p>
+            <button class="buy-btn">🛒 Buy Now</button>
         </div>
         <div class="product-item">
-            <img src="headphones.jpeg" alt="product 4">
-                <h2>Sony WH-1000XM5 Headphones</h2>
-                <p>Noise Cancellation: ANC<br>
-                Battery: 8 Hours<br>
-                Warranty: 1 YEAR
-                </p>
-                <p>₹27,999</p>
-                <button>Add to cart</button>
+            <div class="product-image">
+                <img src="assets/s26.png" alt="Samsung Galaxy S26">
+                <div class="wishlist">♥</div>
+            </div>
+            <h3>Samsung Galaxy S26</h3>
+            <p class="product-desc">Epic performance. Epic cameras.</p>
+            <p class="product-specs">Ram: 12GB | Storage: 256GB</p>
+            <p class="price">₹74,999</p>
+            <button class="buy-btn">🛒 Buy Now</button>
         </div>
         <div class="product-item">
-            <img src="smatwatch.jpeg" alt="product 5">
-            <h2>Apple Watch Ultra</h2>
-            <p>Display: 49mm Always-On<br>
-            Battery: 36 Hours<br>
-            Warranty: 1 YEAR
-            </p>
-            <p>₹79,900</p>
-            <button>Add to cart</button>
+            <div class="product-image">
+                <img src="assets/headphones.jpeg" alt="Sony WH-1000XM5">
+                <div class="wishlist">♥</div>
+            </div>
+            <h3>Sony WH-1000XM5</h3>
+            <p class="product-desc">Industry leading noise canceling.</p>
+            <p class="product-specs">Noise Cancellation: ANC | Battery: 8H</p>
+            <p class="price">₹29,990</p>
+            <button class="buy-btn">🛒 Buy Now</button>
         </div>
         <div class="product-item">
-            <img src="ipad air.png" alt="product 6">
-            <h2>iPad Air</h2>
-            <p>Display: 11-inch Liquid Retina<br>
-            Storage: 256GB<br>
-            Warranty: 1 YEAR
-            </p>
-            <p>₹69,999</p>
-            <button>Add to cart</button>
+            <div class="product-image">
+                <img src="assets/smatwatch.jpeg" alt="Apple Watch Ultra">
+                <div class="wishlist">♥</div>
+            </div>
+            <h3>Apple Watch Series 9</h3>
+            <p class="product-desc">Smarter. Brighter. Mightier.</p>
+            <p class="product-specs">Display: 49mm | Battery: 36 Hours</p>
+            <p class="price">₹41,900</p>
+            <button class="buy-btn">🛒 Buy Now</button>
         </div>
     </section>
+
+    <section class="features">
+        <div class="feature">
+            <div class="feature-icon">🚚</div>
+            <h4>Free Shipping</h4>
+            <p>On all orders above ₹999</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">🛡️</div>
+            <h4>1 Year Warranty</h4>
+            <p>On all eligible products</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">↩️</div>
+            <h4>Easy Returns</h4>
+            <p>30 day return policy</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">🎧</div>
+            <h4>24/7 Support</h4>
+            <p>We are here to help you</p>
+        </div>
+    </section>
+
     <footer>
-        <p>© 2026 Amazon Clone. All rights reserved.</p>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Amazon</h4>
+                <p>Your one-stop destination for everything you need.</p>
+                <div class="social">
+                    <a href="#">f</a>
+                    <a href="#">𝕏</a>
+                    <a href="#">📷</a>
+                    <a href="#">▶</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">All Products</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Deals</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get the latest updates and exclusive offers.</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Amazon. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
